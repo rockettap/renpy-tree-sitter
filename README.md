@@ -1,7 +1,7 @@
 # renpy-tree-sitter
 
 Tree-sitter grammar for [Ren'Py](https://www.renpy.org) scripts, used by the
-[`renpy-zed`](https://github.com/rockettap/renpy-zed) Zed extension.
+[Ren'Py DevTools](https://github.com/rockettap/renpy-devtools) Zed extension.
 
 This repository is standalone: Zed clones it at a pinned revision when the
 extension is installed, then compiles `src/parser.c` directly. It never runs
